@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-	int x, y;
+	double x, y;
 	char op;
 	cout <<"Enter first number : "<<endl;
 	cin>>x;
@@ -12,19 +12,19 @@ int main()
 	cin>>y;
 	if (op =='+')
 	{
-	cout <<x+y<<endl;
+	cout <<" Result: "<<x+y<<endl;
 	}
 	else if (op =='-')
-	{cout << x-y<<endl;}
+	{cout <<"Result:"<< x-y<<endl;}
 	else if (op =='*')
-	{cout << x*y<< endl;}
+	{cout <<" Result: "<<x*y<< endl;}
 	else if(op =='/')
 	{ 
 	if (y==0)
 	{cout <<"Cannot divide by zero\n";
 	}
 	else{
-		cout << x/y<<endl;
+		cout <<"Result: "<< x/y<<endl;
 		}
 	}
 	else
