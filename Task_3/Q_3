@@ -1,1 +1,45 @@
 
+#include <iostream>
+using namespace std;
+int main()
+{
+	int x=1000;
+	int y, z;
+	cout <<"Welcome to our Bank\n";
+	cout <<"1. Deposit \n 2. Withdraw \n 3. Check Balance\n";
+	cout <<"Enter your choice : \n";
+	cin >>y;
+	if (y == 1)
+	{ 
+	cout <<"Enter amount to deposit : \n";
+	cin>>z;
+	if (z>0)
+	{
+	cout <<"Deposit Successful ! Current Balance :"<<x+z<<" EGP"<<endl;
+	}
+	else {
+		cout <<"invalid amount \n";}
+	}
+	else if (y == 2)
+	{
+		cout <<"Enter amount to withdraw\n";
+		cin>>z;
+		if (z<=0)
+		{cout <<"invalid amount \n";
+		}
+		else if(z>x){
+			 cout <<"A thief and hungry people \n";}
+			 else {
+		cout <<"Withdraw Successful ! Current Balance : "<<x-z<<" EGP"<<endl;
+			 }
+	}
+		else if (y ==3)
+		{
+			cout <<"Current Balance : "<<x<<"EGP"<<endl;
+		}
+		else 
+		{
+			cout<<"invalid choice\n";
+		}
+	return 0;
+}
