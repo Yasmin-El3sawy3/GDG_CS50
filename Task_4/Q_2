@@ -1,1 +1,47 @@
-
+#include <iostream>
+using namespace std ;
+int main ()
+{ char ch;
+	do
+	{
+	int n;
+	int even =0;
+	int odd =0;
+	bool test = true;
+	cout <<"Enter a number : "<<endl;
+	cin>>n;
+	if (cin.fail())
+	{
+		cout<<"Invalid input you must enter a number \n";
+		cin.clear();
+		cin.ignore(1000,'\n');
+		test= false;
+	}
+	for(int i =1 ; i<=n ; i++)
+	{
+		if (test == false)
+		{ break;}
+		if (i%2== 0){
+			cout << i<<"  - Even\n";
+			even++;
+		}
+			else 
+			{ cout <<i<<"  - Odd\n";
+			odd++;
+			}
+	}
+			cout <<endl<<endl;
+			if (test == false )
+			{
+				cout <<"Do you want to try again ?(n/y)\n ";
+				cin>>ch;	
+			}
+			else {
+			cout<<"Even Count : "<<even<<endl;
+			cout <<"Odd Count : "<<odd<<endl;
+				}
+	}
+			while (ch == 'y'|| ch == 'Y');
+			return 0 ;
+			
+		}
