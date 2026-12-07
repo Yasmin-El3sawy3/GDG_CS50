@@ -39,6 +39,7 @@ int main ()
 			else {
 			cout<<"Even Count : "<<even<<endl;
 			cout <<"Odd Count : "<<odd<<endl;
+            ch ='n'; 
 				}
 	}
 			while (ch == 'y'|| ch == 'Y');
